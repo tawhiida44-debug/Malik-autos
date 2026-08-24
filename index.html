@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Autospares Ltd — Genuine Auto Parts, Nakuru</title>
+    <meta name="description" content="Toyota, Nissan, Subaru, Mazda & all Japanese‑vehicle spare parts. Confirm fitment — Send chassis or number‑plate. Biashara Street, Nakuru CBD.">
+    <meta name="theme-color" content="#0A0A0A">
+
+    <!--  FALLBACK SYSTEM FONTS — NO DEAD LINKS EVER -->
+    <style>
+        /*  EXACT MALIK LUXURY PALETTE — PERFECTED */
+        :root {
+            --rich-black: #0A0A0A;
+            --gold: #C5A253;
+            --gold-light: #D4B978;
+            --cream: #F9F6F0;
+            --charcoal: #1E1E1E;
+            --white: #FFFFFF;
+            --soft-grey: #8A8A8A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--rich-black);
+            font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        h1, h2, h3, .logo, footer h4 {
+            font-family: Georgia, Cambria, 'Times New Roman', Times, serif;
+        }
+
+        .wrap {
+            width: 92%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        /* === TOP INFO BAR === */
+        .topbar {
+            background: var(--rich-black);
+            color: var(--soft-grey);
+            font-size: .85rem;
+            padding: .8rem 0;
+            border-bottom: 1px solid rgba(197, 162, 83, .18);
+        }
+        .topbar .wrap {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: .6rem;
+        }
+
+        /* === HEADER — RICH BLACK + GOLD === */
+        header {
+            background: var(--rich-black);
+            border-bottom: 1px solid var(--gold);
+            padding: 1.4rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .header-main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .logo {
+            color: var(--gold);
+            font-size: 1.6rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /*  CAR SELECTOR — Elegant */
+        .car-selector {
+            background: rgba(30, 30, 30, .65);
+            padding: .75rem 1.2rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: .85rem;
+            flex-wrap: wrap;
+            border: 1px solid rgba(197, 162, 83, .25);
+            font-size: .9rem;
+            color: var(--white);
+        }
+        select, button, .btn {
+            padding: .65rem 1rem;
+            border-radius: 6px;
+            border: 1px solid rgba(197, 162, 83, .35);
+            font: inherit;
+            font-size: .9rem;
+            cursor: pointer;
+            background: var(--charcoal);
+            color: var(--white);
+        }
+        select:focus, button:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        /*  LUXURY BUTTON — PERFECTED */
+        .btn-luxury {
+            background: var(--gold);
+            color: var(--rich-black);
+            border: 1px solid var(--gold);
+            padding: .85rem 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: all .28s ease;
+            font-size: .9rem;
+        }
+        .btn-luxury:hover {
+            background: var(--gold-light);
+            transform: translateY(-1px);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+        }
+        .btn-outline:hover {
+            background: rgba(197, 162, 83, .08);
+        }
+
+        nav.desktop {
+            display: flex;
+            gap: 2rem;
+        }
+        nav.desktop a {
+            color: var(--soft-grey);
+            font-size: .95rem;
+            transition: color .2s;
+            text-decoration: none;
+        }
+        nav.desktop a:hover {
+            color: var(--gold);
+        }
+
+        /* === HERO & BANNER — GENEROUS SPACING === */
+        .hero {
+            padding: 4.5rem 0 5.5rem;
+        }
+        .hero h1 {
+            font-size: clamp(2.1rem, 5vw, 3.2rem);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--rich-black);
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--charcoal);
+            opacity: .82;
+            margin-bottom: 2.2rem;
+            max-width: 640px;
+            line-height: 1.8;
+        }
+        .banner {
+            background: var(--white);
+            border: 1px solid rgba(197, 162, 83, .22);
+            border-radius: 14px;
+            padding: 2.2rem 2.5rem;
+            margin: 3.5rem 0;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 6px 24px rgba(10, 10, 10, .04);
+        }
+        .banner h3 {
+            font-size: 1.3rem;
+            margin-bottom: .5rem;
+            color: var(--rich-black);
+        }
+        .banner p {
+            color: var(--soft-grey);
+            max-width: 600px;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin: 4.5rem 0 1.8rem;
+            color: var(--rich-black);
+        }
+        .category-title {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            margin-bottom: .6rem;
+        }
+
+        /* === CATEGORIES GRID === */
+        .grid4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 1.8rem;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid rgba(197, 162, 83, .2);
+            border-radius: 12px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            transition: all .28s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .03);
+        }
+        .cat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+            box-shadow: 0 8px 30px rgba(197, 162, 83, .08);
+        }
+        .cat-card .icon {
+            font-size: 2.2rem;
+            margin-bottom: .9rem;
+        }
+        .cat-card h3 {
+            font-size: 1rem;
+            margin-bottom: .3rem;
+            color: var(--rich-black);
+        }
+        .cat-card p {
+            font-size: .88rem;
+            color: var(--soft-grey);
+            line-height: 1.55;
+        }
+
+        /* === PRODUCT CARDS === */
+        .grid3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 2rem;
+        }
+        .product-card {
+            background: var(--white);
+            border: 1px solid rgba(197, 162, 83, 0.2);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: transform .25s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+        }
+        .prod-img {
+            height: 185px;
+            background: rgba(249, 246, 240, .7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--soft-grey);
+            font-size: .9rem;
+        }
+        .prod-body {
+            padding: 1.6rem;
+        }
+        .prod-body h4 {
+            font-size: .95rem;
+            line-height: 1.55;
+            margin-bottom: .9rem;
+            min-height: 2.8rem;
+            color: var(--rich-black);
+            font-weight: 500;
+        }
+        .badges {
+            display: flex;
+            gap: .5rem;
+            margin-bottom: .9rem;
+            flex-wrap: wrap;
+        }
+        .bdg {
+            font-size: .72rem;
+            padding: .28rem .7rem;
+            border-radius: 50px;
+            font-weight: 500;
+            letter-spacing: .3px;
+        }
+        .bdg.gold { background: rgba(197, 162, 83, .12); color: #94752F; }
+        .bdg.green { background: rgba(5, 150, 105, .08); color: #047857; }
+        .bdg.charcoal { background: rgba(30, 30, 30, .06); color: var(--charcoal); }
+        .price {
+            color: var(--rich-black);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: .7rem;
+        }
+        .price del {
+            font-weight: 400;
+            color: var(--soft-grey);
+            font-size: .95rem;
+        }
+        .prod-btns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: .75rem;
+        }
+        .prod-btns button, .prod-btns a {
+            padding: .75rem;
+            font-size: .85rem;
+            border-radius: 6px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        /* === CHASSIS / FORMS === */
+        .chassis-box {
+            background: var(--white);
+            border: 1px solid rgba(197, 162, 83, .22);
+            border-radius: 12px;
+            padding: 2.2rem;
+            margin: 4rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .03);
+        }
+        .chassis-box h3 {
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+            color: var(--rich-black);
+        }
+        .chassis-box p {
+            color: var(--soft-grey);
+            margin-bottom: 1.5rem;
+            line-height: 1.75;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.2rem;
+        }
+        label {
+            display: block;
+            margin-bottom: .5rem;
+            font-weight: 500;
+            color: var(--rich-black);
+        }
+        input, textarea {
+            width: 100%;
+            padding: .85rem 1.1rem;
+            border-radius: 6px;
+            border: 1px solid rgba(197, 162, 83, .28);
+            font: inherit;
+            background: var(--cream);
+            color: var(--rich-black);
+        }
+        input:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: var(--white);
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: var(--rich-black);
+            color: var(--soft-grey);
+            padding: 4.5rem 0 2.2rem;
+            margin-top: 7rem;
+            border-top: 1px solid rgba(197, 162, 83, .25);
+        }
+        .footgrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        footer h4 {
+            color: var(--gold);
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+        }
+        footer p, footer a {
+            line-height: 1.9;
+            font-size: .95rem;
+        }
+        footer a {
+            color: var(--soft-grey);
+            transition: color .2s;
+            text-decoration: none;
+        }
+        footer a:hover {
+            color: var(--gold);
+        }
+        .copyright {
+            border-top: 1px solid rgba(197, 162, 83, .12);
+            padding-top: 1.8rem;
+            text-align: center;
+            font-size: .88rem;
+            color: rgba(138, 138, 138, .7);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav.desktop { display: none; }
+            .prod-btns { grid-template-columns: 1fr; }
+            .hero { padding: 3rem 0 4rem; }
+            .banner { padding: 1.8rem; flex-direction: column; text-align: center; }
+            .grid4, .grid3 { gap: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- === TOP INFO BAR === -->
+<div class="topbar">
+    <div class="wrap">
+        <span> Malik Autospares Ltd — Biashara Street, Nakuru CBD</span>
+        <span> Tel: 051 221 1122 • WhatsApp: replace‑with‑mobile</span>
+    </div>
+</div>
+
+<!-- === HEADER === -->
+<header>
+    <div class="wrap header-main">
+        <a href="#" class="logo">MALIK AUTOSPARES</a>
+
+        <div class="car-selector" id="carSelector">
+            <span> My Car:</span>
+            <select id="make" onchange="updateModels()">
+                <option value="">— Select Make —</option>
+                <option selected>Toyota</option>
+                <option>Nissan</option>
+                <option>Subaru</option>
+                <option>Mazda</option>
+                <option>Honda</option>
+                <option>Mitsubishi</option>
+                <option>Suzuki</option>
+                <option>Isuzu / Fuso</option>
+            </select>
+            <select id="model">
+                <option value="">— Model —</option>
+            </select>
+            <select id="year">
+                <option value="">— Year —</option>
+            </select>
+            <button style="padding:.45rem .9rem;font‑size:.85rem;">Apply</button>
+        </div>
+
+        <nav class="desktop">
+            <a href="#categories">Categories</a>
+            <a href="#new">New Arrivals</a>
+            <a href="#offers">Offers</a>
+            <a href="#request">Request Part</a>
+        </nav>
+        <button class="btn-luxury" style="padding:.65rem 1.4rem;font‑size:.85rem;">Cart (0)</button>
+    </div>
+</header>
+
+<!-- === HERO === -->
+<section class="hero wrap">
+    <h1>Quality Genuine & Japanese‑Vehicle Auto Parts — Nakuru</h1>
+    <p>All parts for Toyota — Probox, Fielder, Hilux, Prado & full range — plus Nissan, Subaru, Mazda, Honda & Suzuki. Genuine, OEM & Ex‑Japan Used — confirm fitment absolutely FREE before ordering.</p>
+    <div style="display:flex;gap:1.2rem;flex-wrap:wrap;">
+        <button class="btn-luxury">Browse Parts</button>
+        <button class="btn-luxury btn-outline" onclick="document.querySelector('#chassisSection').scrollIntoView({behavior:'smooth'})">Check Fitment</button>
+    </div>
+
+    <div class="banner">
+        <div>
+            <p class="category-title">Fitment Guarantee</p>
+            <h3>Send Chassis / Number‑Plate — We Confirm It Fits</h3>
+            <p>Not entirely certain? Enter chassis/VIN like “NCP51‑0012345”, engine‑code “1NZ‑FE”, “2KD”, or simply upload your plate photo — we reply usually within minutes.</p>
+        </div>
+        <button class="btn-luxury">Check Fit Now</button>
+    </div>
+</section>
+
+<!-- === CATEGORIES === -->
+<section class="wrap" id="categories">
+    <p class="category-title">Browse Our Full Inventory</p>
+    <h2>Shop by Category</h2>
+    <div class="grid4">
+        <a href="#engine" class="cat-card">
+            <div class="icon">
+</div>
+            <h3>Engine & Engine Parts</h3>
+            <p>Pistons, Rings, Gaskets, Water Pump…</p>
+        </a>
+        <a href="#gearbox" class="cat-card">
+            <div class="icon"></div>
+            <h3>Gearbox & Transmission</h3>
+            <p>Clutch, Shafts, CV Joints, Oil…</p>
+        </a>
+        <a href="#suspension" class="cat-card">
+            <div class="icon"></div>
+            <h3>Suspension & Steering</h3>
+            <p>Shocks, Arms, Ball‑joints…</p>
+        </a>
+        <a href="#brakes" class="cat-card">
+            <div class="icon"></div>
+            <h3>Braking System</h3>
+            <p>Pads, Discs, Drums, Fluid…</p>
+        </a>
+        <a href="#electrical" class="cat-card">
+            <div class="icon"></div>
+            <h3>Electrical & Lighting</h3>
+            <p>Bulbs, Batteries, Alternators…</p>
+        </a>
+        <a href="#tyres" class="cat-card">
+            <div class="icon"></div>
+            <h3>Tyres, Wheels & Rims</h3>
+            <p>All sizes, Caps, Pressure…</p>
+        </a>
+        <a href="#body" class="cat-card">
+            <div class="icon"></div>
+            <h3>Body Parts & Exterior</h3>
+            <p>Bumpers, Mirrors, Windscreens…</p>
+        </a>
+        <a href="#interior" class="cat-card">
+            <div class="icon"></div>
+            <h3>Interior Accessories</h3>
+            <p>Seats, Covers, Mats…</p>
+        </a>
+        <a href="#service" class="cat-card">
+            <div class="icon"></div>
+            <h3>Service — Filters & Consumables</h3>
+            <p>Oil/Air/Fuel Filters, Plugs…</p>
+        </a>
+        <a href="#fasteners" class="cat-card">
+            <div class="icon"></div>
+            <h3>Bolts, Bearings & Fasteners</h3>
+            <p>Nuts, Bolts, Wheel‑bearings…</p>
+        </a>
+        <a href="#care" class="cat-card">
+            <div class="icon"></div>
+            <h3>Car Care & Tools</h3>
+            <p>Polish, Cleaners, Jack…</p>
+        </a>
+        <a href="#decals" class="cat-card">
+            <div class="icon"></div>
+            <h3>Decals & Decor</h3>
+            <p>Universal fits — all cars…</p>
+        </a>
+    </div>
+</section>
+
+<!-- === PRODUCTS === -->
+<section class="wrap" id="new">
+    <p class="category-title">Quality Assured</p>
+    <h2>Featured & New Arrivals</h2>
+    <div class="grid3">
+        <div class="product-card">
+            <div class="prod-img">[Photo — Brake Pads Front]</div>
+            <div class="prod-body">
+                <div class="badges">
+                    <span class="bdg gold">Genuine Toyota</span>
+                    <span class="bdg green">Stock: Nakuru</span>
+                </div>
+                <h4>Brake Pads Front — Toyota Probox / Succeed NCP50‑51 2002‑2020</h4>
+                <div class="price">KSh 2,450 <del>KSh 2,900</del></div>
+                <div class="prod-btns">
+                    <button class="btn-luxury" style="padding:.6rem;">Add</button>
+                    <a href="#" class="btn-luxury btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="prod-img">[Photo — Engine Oil]</div>
+            <div class="prod-body">
+                <div class="badges">
+                    <span class="bdg gold">OEM Spec</span>
+                    <span class="bdg green">In Stock</span>
+                </div>
+                <h4>Engine Oil Fully Synthetic — 5W‑30 4L Universal / Most Petrol & Diesel</h4>
+                <div class="price">KSh 3,850</div>
+                <div class="prod-btns">
+                    <button class="btn-luxury" style="padding:.6rem;">Add</button>
+                    <a href="#" class="btn-luxury btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="prod-img">[Photo — Rear Shock Absorber]</div>
+            <div class="prod-body">
+                <div class="badges">
+                    <span class="bdg charcoal">Ex‑Japan Used</span>
+                    <span class="bdg">Nairobi — 2 days</span>
+                </div>
+                <h4>Shock Absorber Rear — Toyota Fielder / Axio NZE141 2007‑2012</h4>
+                <div class="price">KSh 1,800</div>
+                <div class="prod-btns">
+                    <button class="btn-luxury" style="padding:.6rem;">Add</button>
+                    <a href="#" class="btn-luxury btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- === CHASSIS CHECK === -->
+<section class="wrap chassis-box" id="chassisSection">
+    <p class="category-title">Extract Fit condirmation</p>
+    <h3>Confirm This Fits Your Vehicle</h3>
+    <p>Not entirely certain? Send chassis/VIN like “NCP51‑0012345”, engine‑code “1NZ‑FE”, “2KD”, or simply upload a clear photo of your vehicle’s number‑plate — we cross‑reference & reply confirming exact part compatibility usually within minutes.</p>
+    <div class="form-row">
+        <div>
+            <label>Chassis / VIN / Engine‑Code</label>
+            <input placeholder="e.g. NCP51, 1NZ‑FE…">
+        </div>
+        <div>
+            <label>Or Upload Plate Photo</label>
+            <input type="file" accept="image/*">
+        </div>
+    </div>
+    <div class="form-row">
+        <input placeholder="Looking for which part? e.g. Water Pump…">
+        <button class="btn-luxury">Send & Check FREE</button>
+    </div>
+</section>
+
+<!-- === REQUEST PART SECTION === -->
+<section class="wrap chassis-box" id="request">
+    <p class="category-title">Hard‑to‑Find Parts</p>
+    <h3>Can’t Find Exactly What You Need?</h3>
+    <p>Tell us make, model, year & chassis — even rare or older vehicles; we source or order directly for you fast & fairly priced.</p>
+    <div class="form-row">
+        <input placeholder="Part Name / Description">
+        <input placeholder="Make & Model">
+    </div>
+    <div class="form-row">
+        <input placeholder="Year / Engine Code">
+        <button class="btn-luxury">Request & Quote</button>
+    </div>
+</section>
+
+<!-- === FOOTER === -->
+<footer>
+    <div class="wrap footgrid">
+        <div>
+            <h4>MALIK AUTOSPARES LTD</h4>
+            <p> Biashara Street — Nakuru CBD</p>
+            <p> Tel: 051 221 1122</p>
+            <p> WhatsApp: replace‑with‑mobile</p>
+            <p> Hours: Monday – Saturday 7.30 AM – 6.00 PM</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <p><a href="#categories">All Categories</a></p>
+            <p><a href="#offers">Special Offers</a></p>
+            <p><a href="#new">Newest Parts</a></p>
+            <p><a href="#request">Hard‑to‑find Parts</a></p>
+        </div>
+        <div>
+            <h4>Services & Info</h4>
+            <p><a href="#">Fitment Check — Absolutely FREE</a></p>
+            <p><a href="#">Delivery — Nakuru Town FREE / Rongai KSh 300 / Nairobi KSh 500</a></p>
+            <p><a href="#">Payment — M‑Pesa / Cash / Bank Transfer</a></p>
+            <p><a href="#">Returns & Warranty Policy</a></p>
+        </div>
+    </div>
+    <div class="wrap copyright">
+        © 2026 Malik Autospares Ltd — All Rights Reserved
+    </div>
+</footer>
+
+<!-- === CAR SELECTOR SCRIPT — FULL & WORKING === -->
+<script>
+const carData = {
+    Toyota: ["Probox","Succeed","Fielder","Premio","Allion","Corolla","Vitz","Passo","Belta","Axio","NZE","IST","Noah","Voxy","Wish","Alphard","Prado 120/150","Hilux Single/Double Cab","Hiace","Land Cruiser","Vanguard","Harrier"],
+    Nissan: ["Note","March","Tiida","Wingroad","AD Van","Sunny","X‑Trail","Navara","Hardbody"],
+    Subaru: ["Forester","Impreza","Legacy","Outback"],
+    Mazda: ["Demio","Axela","Atenza","CX‑5","Bongo"],
+    Honda: ["Fit","Insight","CR‑V","Vezel"],
+    Mitsubishi: ["Lancer","Pajero","Canter"],
+    Suzuki: ["Alto","Swift","Escudo"],
+    "Isuzu / Fuso": ["N‑Series","F‑Series","Elf","Canter"]
+};
+const years = Array.from({length: 25}, (_, i) => String(2025 ‑ i));
+
+function updateModels(){
+    const make = document.getElementById('make').value,
+          mSel = document.getElementById('model'),
+          ySel = document.getElementById('year');
+    mSel.innerHTML = '<option value="">— Select Model —</option>';
+    ySel.innerHTML = '<option value="">— Select Year —</option>';
+    if (!make) { mSel.disabled = ySel.disabled = true; return; }
+    carData[make].forEach(m => mSel.innerHTML += `<option>${m}</option>`);
+    years.forEach(y => ySel.innerHTML += `<option>${y}</option>`);
+    mSel.disabled = ySel.disabled = false;
+}
+updateModels();
+</script>
+
+</body>
+</html>
